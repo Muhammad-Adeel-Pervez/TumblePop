@@ -1,14 +1,12 @@
 # Tumble Pop 🎮
 
-A 2D arcade-style game developed in C++ using the SFML library as part of our programming project.
+A 2D arcade-style game clone developed in C++ using the SFML library as part of our programming project.
 
-Tumble Pop is a game development project where we explored how to bring game mechanics, player interactions, and object-oriented programming concepts together in a playable experience. The main goal was to build a working game while understanding what goes on behind the scenes, from handling game objects to managing movement and interactions.
+Tumble Pop is a game development project where we explored how to bring game mechanics, and player interactions together in a playable experience. The main goal was to build a working game while understanding what goes on behind the scenes, from handling game objects to managing movement and interactions.
 
 ## About the Project
 
-This project was an opportunity to put our C++ and object-oriented programming knowledge into practice.
-
-Rather than just writing individual programs, we worked on building a complete game environment, organizing its components, handling interactions, and making different gameplay elements work together.
+This project was an opportunity to put our C++.
 
 We used SFML for graphics, input handling, and creating the overall game experience.
 
@@ -19,13 +17,12 @@ We used SFML for graphics, input handling, and creating the overall game experie
 - **Power-ups:** Different power-ups that enhance player abilities.
 - **Enemy Interactions:** Gameplay interactions involving enemies and the player.
 - **Game Environment:** A structured grid-based game layout.
-- **Object-Oriented Design:** Organized game components using C++ classes and OOP principles.
 
 ## Technologies Used
 
 - **Language:** C++
 - **Graphics Library:** SFML 2.6.2
-- **Concepts:** Object-Oriented Programming, Game Logic, Collision Handling, and Event Handling.
+- **Concepts:** Game Logic, Collision Handling, and Event Handling.
 
 ## Game Configuration
 
@@ -49,7 +46,7 @@ Working on Tumble Pop helped me understand how different parts of a game come to
 
 Some of the key things I gained experience with include:
 
-- Applying object-oriented programming concepts in a larger project.
+- Applying programming concepts in a project.
 - Organizing game components and managing their interactions.
 - Working with SFML for graphics and game development.
 - Understanding game loops, frame rates, and event handling.
@@ -74,7 +71,7 @@ Open the project in your development environment, configure the SFML libraries, 
 
 ## Project Purpose
 
-Tumble Pop represents our practical experience with C++ game development and object-oriented programming. It was a valuable learning experience that helped us move beyond individual programming exercises and work on a complete software project.
+Tumble Pop represents our practical experience with C++ game development. It was a valuable learning experience that helped us move beyond individual programming exercises and work on a complete software project.
 
 ---
 
